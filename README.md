@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/formula-conformance-checker)](https://m8ven.ai/mcp/apumiaaifund/formula-conformance-checker?s=readme)
+
 [![CI Verification](https://github.com/apumiaaifund/formula-conformance-checker-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/apumiaaifund/formula-conformance-checker-demo/actions/workflows/ci.yml)
 
 <p align="center"><img src="assets/logo.svg" alt="logo" width="400"></p>
